@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placements Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, rgb(243, 152, 232),rgb(243, 152, 232));
+            color: white;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            text-align: center;
+        }
+        .card {
+            background: white;
+            color: black;
+            border-radius: 10px;
+            padding: 30px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        .card-title {
+            font-weight: bold;
+        }
+        .btn-primary {
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2 class="mb-4">Placements Dashboard</h2>
+    <div class="row justify-content-center">
+        <!-- Placements Card -->
+        <div class="col-md-5 mb-3">
+            <div class="card">
+                <h4 class="card-title">Placements</h4>
+                <p>Manage student placements and company visits.</p>
+                <a href="teachersplacements.php" class="btn btn-primary">Go to Placements</a>
+            </div>
+        </div>
+        <!-- Resume Card -->
+        <div class="col-md-5">
+            <div class="card">
+                <h4 class="card-title">Resume</h4>
+                <p>Review and approve student resumes.</p>
+                <a href="techersresume.php" class="btn btn-primary">Go to Resume</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

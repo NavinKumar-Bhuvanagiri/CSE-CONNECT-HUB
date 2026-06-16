@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Swap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f0f2f5;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            margin-top: 50px;
+        }
+        .card {
+            border: none;
+            border-radius: 15px;
+            background: linear-gradient(145deg, #ff66b2, #ff3385);
+            color: white;
+            transition: transform 0.3s ease-in-out;
+        }
+        .card:hover {
+            transform: scale(1.05);
+        }
+        .card-body {
+            padding: 30px;
+            text-align: center;
+        }
+        .card-title {
+            font-size: 1.75rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .card-text {
+            font-size: 1.1rem;
+            margin-top: 10px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: bold;
+            color: #ff3385;
+            margin-bottom: 20px;
+        }
+        .card-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .feature-card {
+            width: 280px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1><u>Welcome to the Skill Swap</u></h1>
+        <p class="text-center">This module allows you to share and view internships and certificates.</p>
+        <div class="card-container">
+            <!-- Share a Skill Card -->
+            <div class="feature-card">
+                <a href="share_skill.php" class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Share a Skill</h5>
+                        <p class="card-text">Share your internships, certificates, and skills with others!</p>
+                    </div>
+                </a>
+            </div>
+            
+            <!-- See All Skills Card -->
+            <div class="feature-card">
+                <a href="see_skills.php" class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">See All Skills</h5>
+                        <p class="card-text">Browse through all the shared internships and certificates.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

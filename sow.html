@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student of the Week</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f4f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .container {
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .card {
+      background-color: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 30px;
+      width: 300px;
+      text-align: center;
+      transition: transform 0.2s ease;
+    }
+    .card:hover {
+      transform: scale(1.03);
+    }
+    .card h2 {
+      color: #333;
+      margin-bottom: 20px;
+    }
+    .card a {
+      display: inline-block;
+      text-decoration: none;
+      background-color: #4CAF50;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+    .card a:hover {
+      background-color: #388e3c;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- Card 1: Enter Scores -->
+  <div class="card">
+    <h2>Enter Scores</h2>
+    <p>Teacher can assign daily scores to students by selecting year-wise list.</p>
+    <a href="enter_scores.php">Go to Score Entry</a>
+  </div>
+
+  <!-- Card 2: View Top Students -->
+  <div class="card">
+    <h2>View Top Students</h2>
+    <p>View top scoring students by selecting academic year from dropdown.</p>
+    <a href="view_scores.php">View Scores</a>
+    
+  </div>
+  <a href="additionalteacher.php">home</a>
+</div>
+
+</body>
+</html>

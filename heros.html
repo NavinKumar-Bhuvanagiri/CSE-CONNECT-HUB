@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hidden Heroes</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .card {
+            width: 18rem;
+            margin: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .card-body {
+            text-align: center;
+        }
+        .card-title {
+            font-weight: bold;
+        }
+        .card:hover {
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container text-center">
+        <h1 class="mb-4">Hidden Heroes Module</h1>
+        <div class="row justify-content-center">
+            <!-- Card 1: Share About a Hero -->
+            <div class="card" style="cursor: pointer;" onclick="window.location.href='addhero.php'">
+                <div class="card-body">
+                    <h5 class="card-title">Share About a Hero</h5>
+                    <p class="card-text">Submit details about an inspiring hero!</p>
+                </div>
+            </div>
+
+            <!-- Card 2: View Heroes -->
+            <div class="card" style="cursor: pointer;" onclick="window.location.href='viewhero.php'">
+                <div class="card-body">
+                    <h5 class="card-title">View Heroes</h5>
+                    <p class="card-text">See the list of all hidden heroes!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
